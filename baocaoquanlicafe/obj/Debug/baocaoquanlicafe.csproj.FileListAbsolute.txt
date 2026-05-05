@@ -1,0 +1,11 @@
+E:\C#\baocaoquanlicafe\bin\Debug\baocaoquanlicafe.exe.config
+E:\C#\baocaoquanlicafe\bin\Debug\baocaoquanlicafe.exe
+E:\C#\baocaoquanlicafe\bin\Debug\baocaoquanlicafe.pdb
+E:\C#\baocaoquanlicafe\obj\Debug\baocaoquanlicafe.csproj.AssemblyReference.cache
+E:\C#\baocaoquanlicafe\obj\Debug\baocaoquanlicafe.Properties.Resources.resources
+E:\C#\baocaoquanlicafe\obj\Debug\baocaoquanlicafe.csproj.GenerateResource.cache
+E:\C#\baocaoquanlicafe\obj\Debug\baocaoquanlicafe.csproj.CoreCompileInputs.cache
+E:\C#\baocaoquanlicafe\obj\Debug\baocaoquanlicafe.exe
+E:\C#\baocaoquanlicafe\obj\Debug\baocaoquanlicafe.pdb
+E:\C#\baocaoquanlicafe\obj\Debug\baocaoquanlicafe.exe.config
+E:\C#\baocaoquanlicafe\obj\Debug\baocaoquanlicafe.frmKiemKeBanHang.resources
